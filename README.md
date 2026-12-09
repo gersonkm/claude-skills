@@ -7,6 +7,7 @@ Plugins do [Claude Code](https://code.claude.com/docs), abertos para quem quiser
 | Plugin | O que faz |
 |---|---|
 | [`decisoes`](plugins/decisoes/) | Discute decisões com você de forma crítica, uma de cada vez, e registra o porquê de cada escolha num documento que continua fazendo sentido para quem não estava na conversa. Dois comandos: **`/decisoes:tira-do-papel <ideia>`**, que você chama quando tem uma ideia nova e o Claude cria o projeto (pasta, git, repositório privado no GitHub) e conduz as decisões até o `CLAUDE.md`; e **`/decisoes:discute`**, que o próprio Claude sugere quando a conversa, num projeto, vira uma escolha entre alternativas. |
+| [`arquitetura`](plugins/arquitetura/) | Acha onde o código pede refatoração: **`/arquitetura:mapa-de-consertos`** conta quantas obras diferentes precisaram consertar o mesmo pedaço de código (um script, para rodar na retrospectiva de cada versão), e **`/arquitetura:revisa <área>`** percorre a área apontada com uma IA de contexto limpo e entrega as candidatas a refatorar, com o antes e o depois de cada uma; a escolhida segue para uma discussão do `decisoes`. |
 
 📖 **Passo a passo ilustrado, com exemplos de conversa:** https://gersonkm.github.io/claude-skills/
 
@@ -39,11 +40,12 @@ Numa sessão do Claude Code, em qualquer pasta:
 ```
 /plugin marketplace add gersonkm/claude-skills
 /plugin install decisoes@gersonkm
+/plugin install arquitetura@gersonkm
 ```
 
 ### No Claude Desktop (aba Code)
 
-Numa sessão da aba **Code**, clique no **+** ao lado da caixa de mensagem, depois em **Add plugins**. Adicione o marketplace `gersonkm/claude-skills` e instale o plugin `decisoes`.
+Numa sessão da aba **Code**, clique no **+** ao lado da caixa de mensagem, depois em **Add plugins**. Adicione o marketplace `gersonkm/claude-skills` e instale os plugins que quiser (`decisoes`, `arquitetura`).
 
 O que se instala por aqui também vale para o terminal na mesma máquina, e vice-versa.
 

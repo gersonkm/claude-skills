@@ -1,0 +1,10 @@
+{
+  "name": "arquitetura",
+  "description": "Acha onde o código pede refatoração e ajuda a decidir o que fazer: um mapa que conta quantas obras diferentes precisaram consertar o mesmo pedaço de código, e uma revisão de arquitetura da área apontada, com as candidatas a refatorar e o antes e o depois de cada uma.",
+  "author": {
+    "name": "gersonkm",
+    "url": "https://github.com/gersonkm"
+  },
+  "homepage": "https://github.com/gersonkm/claude-skills",
+  "skills": "./skills/"
+}

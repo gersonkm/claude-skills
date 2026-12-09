@@ -12,6 +12,11 @@
       "name": "decisoes",
       "source": "./plugins/decisoes",
       "description": "Discute decisões com você de forma crítica, uma de cada vez, e registra o porquê de cada escolha num documento que continua fazendo sentido para quem não estava na conversa. E tira uma ideia nova do papel: cria o projeto, com repositório privado no GitHub, e conduz as decisões até o CLAUDE.md."
+    },
+    {
+      "name": "arquitetura",
+      "source": "./plugins/arquitetura",
+      "description": "Acha onde o código pede refatoração e ajuda a decidir o que fazer: um mapa que conta quantas obras diferentes precisaram consertar o mesmo pedaço de código, e uma revisão de arquitetura da área apontada, com as candidatas a refatorar e o antes e o depois de cada uma."
     }
   ]
 }
