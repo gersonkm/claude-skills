@@ -70,6 +70,17 @@ a discussão do jeito que o projeto registra decisões): o alcance, o que muda p
 o que conta como pronto. Se a pessoa recusar uma candidata por um motivo que valeria para a próxima revisão, ofereça
 registrá-lo, para a revisão seguinte não sugerir a mesma coisa.
 
+## O modelo e o raciocínio
+
+- **A revisão do sistema inteiro usa o melhor modelo disponível e o raciocínio máximo**, no subagente e na outra IA, se
+  houver. Ela acontece raramente e define semanas de trabalho: um erro de direção custa muito mais que a diferença de preço.
+- **A revisão de uma área só usa o modelo e o raciocínio padrão.**
+- **O desenho que sai da candidata escolhida** (a entrada nova do módulo, a regra única) também merece o melhor modelo e o
+  raciocínio máximo: é ali que um desenho fraco vira rodadas de conserto sem fim.
+- **Dois revisores independentes**, de modelos diferentes e sem ver um ao outro, quando a área vai virar uma obra grande: o
+  que os dois acham pesa mais, e o que só um acha mostra o ponto cego do outro. Cada revisor lê a sua própria cópia do
+  código, para uma sonda de um não mudar o que o outro lê.
+
 ## Proporção
 
 - Uma revisão por área, não pelo código inteiro: o mapa diz onde vale.
