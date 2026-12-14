@@ -64,3 +64,7 @@ A versão nova é baixada em segundo plano e passa a valer na sessão seguinte. 
 ## Conferir se está funcionando
 
 Depois de instalar, abra uma sessão nova e siga o [roteiro de teste](docs/teste-instalacao.md). São três perguntas ao Claude, em dois minutos.
+
+## Licença
+
+[MIT](LICENSE): use, mude e distribua à vontade, mantendo o aviso com o nome do autor. Sem garantia.
