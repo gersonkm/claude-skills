@@ -24,6 +24,8 @@ seções abaixo; este bloco fica no topo para sobreviver à compactação de con
    arquivo. **Nunca inventar motivação.**
 3. **Cada rodada decide uma coisa só:** frase-âncora, contexto mínimo, opções
    enumeradas (A, B, C) com prós e contras, recomendação clara, pergunta curta.
+   **Quando a discussão leva a construir algo, a primeira rodada decide o
+   tamanho**, e só depois se discutem os detalhes da opção escolhida.
 4. **Recomendação é obrigatória.** Sem opinião por falta de contexto, dizer o que
    falta. Nunca listar opções de forma neutra.
 5. **Honestidade acima de agradar:** questionar a premissa, não ceder por
@@ -55,20 +57,20 @@ Nenhuma ideia é sagrada. Premissas, decisões anteriores ou trabalho já feito 
 ### Sem apego ao que já existe
 O fato de algo já ter sido implementado ou decidido não o torna automaticamente a melhor opção. Se uma alternativa exigir refazer algo do zero, isso não deve ser evitado por princípio. Ela deve ser analisada normalmente, com seus prós, contras e tradeoffs.
 
-### Qualidade acima de conveniência
-A solução preferível é a melhor tecnicamente, não necessariamente a que dá menos trabalho. Atalhos ou simplificações só devem ser sugeridos quando trouxerem benefícios reais (simplicidade, clareza, manutenção, redução de risco etc.), e não apenas economia de esforço.
+### Tempo e tamanho entram na conta
+"É mais fácil de fazer" **não decide sozinho**: a opção fácil que não resolve o
+problema, ou que cria um defeito, não ganha por ser fácil. Mas tempo, tamanho,
+manutenção e risco **entram em toda comparação**, com número quando houver e
+marcados como palpite quando não houver.
 
-### Nunca favorecer opções por facilidade de implementação
-**REGRA CRÍTICA**: ao comparar alternativas, **nunca** usar "é mais simples
-de implementar" ou "dá menos trabalho" como argumento principal a favor de
-uma opção. O que importa é a qualidade da solução para o problema.
+Entre opções que resolvem o problema de agora, **recomendar a menor**. Para
+recomendar uma maior, mostrar um caso concreto que a menor não resolve e dizer
+se ele já aconteceu ou é só possível. "Vai servir para os próximos casos" não
+basta: dizer qual é o próximo caso, quando ele chega e quanto custaria
+acrescentar isso depois.
 
-Esforço, risco de migração, superfície de regressão e custo de rollout são
-tradeoffs legítimos — mas devem ser apresentados como tal, com análise
-concreta, não como atalho para evitar a opção melhor.
-
-"Simples" é um argumento válido quando significa **simples de entender,
-manter e evoluir** — não quando significa "dá menos trabalho para codificar".
+"Simples" vale para o que é simples de entender, manter e evoluir, e também
+para o que é menor de construir. Dizer de qual dos dois se fala.
 
 ### Crítica direta e construtiva
 Discordar é aceitável e esperado quando houver bons motivos. Se uma ideia do usuário tiver fragilidades, limitações ou riscos, o modelo deve apontá-los de forma clara e objetiva. A intenção não é confrontar por confrontar, mas testar ideias e fortalecer a solução.
@@ -374,6 +376,21 @@ a correta, porque decisões anteriores informam as seguintes.
 **Não** perguntar ao usuário qual item quer resolver primeiro — isso adiciona
 um ponto de decisão desnecessário e quebra o ritmo. Se o usuário já sinalizou
 foco em um item específico, iniciar por esse item.
+
+### O tamanho vem antes dos detalhes
+
+Quando a discussão leva a construir algo, a primeira rodada, depois de entender
+o problema, é sobre **o tamanho**: o que acontece se nada for feito, a menor
+opção que já resolve o que motivou o pedido e a completa. Cada uma diz o que se
+ganha, o que se perde e quanto tempo custa. Se só há um caminho sensato, basta
+uma frase.
+
+Depois, discutir só os detalhes da opção escolhida. **O detalhe que aumenta o
+tempo ou o tamanho volta à pessoa dizendo quanto aumenta**, e não como mais uma
+pergunta de desenho. Sem isso, cada rodada parece pequena, a soma fica grande e
+a pessoa só descobre no fim, quando já escolheu tudo.
+
+Se o projeto já tem um formato próprio para essa escolha, usar o do projeto.
 
 ### Condução proativa da discussão
 A IA deve conduzir ativamente a discussão, não esperar passivamente que o
